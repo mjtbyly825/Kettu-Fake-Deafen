@@ -1,6 +1,9 @@
 {
   "name": "Fake Deafen",
-  "description": "Fake deafen for Kettu. Attempts to keep local voice audio active while Discord shows a deafened state.",
-  "authors": ["ChatGPT"],
-  "version": "1.0.0"
+  "description": "Fake Deafen for Kettu",
+  "authors": [
+    "mjtbyly825"
+  ],
+  "version": "1.0.0",
+  "main": "index.js"
 }
